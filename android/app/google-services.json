@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896934369955",
+    "project_id": "baiti-residential-servives",
+    "storage_bucket": "baiti-residential-servives.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896934369955:android:cbfbbc9bf518521d9d3d16",
+        "android_client_info": {
+          "package_name": "com.example.baiti_residential_services"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1TbN_dyzTays6Pn66TBPXObF2zu221iM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
